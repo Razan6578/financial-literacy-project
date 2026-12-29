@@ -1,0 +1,109 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  height: 90px;
+}
+
+.nav {
+  justify-self: center;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-list {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.nav-list a:hover {
+  color: #000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.logo svg {
+  width: 46px;
+  height: 45px;
+}
+
+.logo span {
+    color: #000000;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 15px 16px;
+    width: 100%;
+}
+
+.reg-div {
+  margin: 0 50px 0 auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+  margin: 10px
+}
+
+.btn-outline {
+  border: 1px solid #000000;
+  color: #fff;
+  background: #666666;
+}
+
+.btn-outline:hover {
+  background: #666666;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.btn-primary {
+  background: #ffffff;
+  color: #000000;
+}
+
+.btn-primary:hover {
+  background: #d1d1d1;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.btn-second {
+  background: #666666;
+  color: #fff;
+}
+
+.btn-second:hover {
+  background: #494340;
+  color: #fff;
+  transform: scale(1.1);
+}
